@@ -4,11 +4,11 @@ import React, { useState } from "react";
 function StudentManager() {
 
   const [students, setStudents] = useState([
-    { id: 1, name: "Ganesh", course: "AIML" },
-    { id: 2, name: "Rahul", course: "CSE" },
+    { id: 1, name: "Ram", course: "AIML" },
+    { id: 2, name: "Meera", course: "CSE" },
     { id: 3, name: "Haritha", course: "ECE" },
-    { id: 4, name: "Vamsi", course: "IT" },
-    { id: 5, name: "Monvitha", course: "AIML" }
+    { id: 4, name: "Mani", course: "IT" },
+    { id: 5, name: "Lasya", course: "AIML" }
   ]);
 
   const [newStudent, setNewStudent] = useState({
